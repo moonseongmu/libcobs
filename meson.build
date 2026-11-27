@@ -20,7 +20,12 @@ libcobs = library(
 )
 
 unity_inc = include_directories('test/unity')
-unity_lib = static_library('unity', 'test/unity/unity.c', include_directories: unity_inc)
+unity_lib = static_library(
+    'unity',
+    'test/unity/unity.c',
+    include_directories: unity_inc,
+    c_args: c_args,
+)
 
 test_exe = executable(
     'unit_test',

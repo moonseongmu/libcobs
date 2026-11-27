@@ -41,7 +41,7 @@ void cobs_encode_test(void)
                                   dest_buffer_1,
                                   sizeof(correct_buffer_1));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_1), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_1), ret.count);
 
     // wikipedia example 2
     uint8_t src_buffer_2[2] = { 0 };
@@ -55,7 +55,7 @@ void cobs_encode_test(void)
                                   dest_buffer_2,
                                   sizeof(correct_buffer_2));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_2), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_2), ret.count);
 
     // wikipedia example 3
     uint8_t src_buffer_3[3] = { 0x0, 0x11, 0x0 };
@@ -69,7 +69,7 @@ void cobs_encode_test(void)
                                   dest_buffer_3,
                                   sizeof(correct_buffer_3));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_3), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_3), ret.count);
 
     // wikipedia example 4
     uint8_t src_buffer_4[4] = { 0x11, 0x22, 0x00, 0x33 };
@@ -83,7 +83,7 @@ void cobs_encode_test(void)
                                   dest_buffer_4,
                                   sizeof(correct_buffer_4));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_4), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_4), ret.count);
 
     // wikipedia example 5
     uint8_t src_buffer_5[4] = { 0x11, 0x22, 0x33, 0x44 };
@@ -97,7 +97,7 @@ void cobs_encode_test(void)
                                   dest_buffer_5,
                                   sizeof(correct_buffer_5));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_5), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_5), ret.count);
 
     // wikipedia example 6
     uint8_t src_buffer_6[4] = { 0x11, 0x00, 0x00, 0x00 };
@@ -111,7 +111,7 @@ void cobs_encode_test(void)
                                   dest_buffer_6,
                                   sizeof(correct_buffer_6));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_6), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_6), ret.count);
 
     // wikipedia example 7
     uint8_t src_buffer_7[254] = {
@@ -171,7 +171,7 @@ void cobs_encode_test(void)
                                   dest_buffer_7,
                                   sizeof(correct_buffer_7));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_7), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_7), ret.count);
 
     // wikipedia example 8
     uint8_t src_buffer_8[255] = {
@@ -231,7 +231,7 @@ void cobs_encode_test(void)
                                   dest_buffer_8,
                                   sizeof(correct_buffer_8));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_8), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_8), ret.count);
 
     // wikipedia example 9
     uint8_t src_buffer_9[255] = {
@@ -291,7 +291,7 @@ void cobs_encode_test(void)
                                   dest_buffer_9,
                                   sizeof(correct_buffer_9));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_9), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_9), ret.count);
 
     // wikipedia example 10
     uint8_t src_buffer_10[255] = {
@@ -351,7 +351,7 @@ void cobs_encode_test(void)
                                   dest_buffer_10,
                                   sizeof(correct_buffer_10));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_10), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_10), ret.count);
 
     // wikipedia example 11
     uint8_t src_buffer_11[255] = {
@@ -411,7 +411,7 @@ void cobs_encode_test(void)
                                   dest_buffer_11,
                                   sizeof(correct_buffer_11));
     TEST_ASSERT_EQUAL_INT(SUCCESS, ret.status);
-    TEST_ASSERT_EQUAL_INT(sizeof(correct_buffer_11), ret.count);
+    TEST_ASSERT_EQUAL_size_t(sizeof(correct_buffer_11), ret.count);
 }
 
 int main(void)
