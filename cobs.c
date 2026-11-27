@@ -15,7 +15,7 @@ cobs_return cobs_encode(uint8_t *src_buffer,
 {
     cobs_return ret = { .count = 0 };
     // check for null ptrs
-    if (src_buffer == NULL || dest_buffer == NULL)
+    if (src_buffer == nullptr || dest_buffer == nullptr)
     {
         ret.status = NULL_BUFFER;
         return ret;
